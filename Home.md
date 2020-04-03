@@ -1,4 +1,4 @@
-3.1
+# 3.1
 1. 
 * Character LCDs er með mörg litil grids sem eru notuð til að display-a orð eða lítil icons en Graphical LCDs er einn stór grid sem er notað til að display-a myndir.
 * RS pinninn leyfir microcontrollerinum að segja LCD-inu hvort það vill display-a data-ið.
@@ -11,7 +11,7 @@ lcd = characterlcd.Character_LCD_RGB(lcd_rs, lcd_en, lcd_d4, lcd_d5, lcd_d6, lcd
 lcd.message = "Henrik\3 april"
 * með 4 pinnum er microcontrollerinum lengur að senda upplýsingarnar en að nota 8 pinna.
 
-3.2
+# 3.2
 1. 
 * stepper motor er mótor sem er góður í nákvæmri staðsetningu og hraðastýringu á meðan DC mótor bara sníst.
 * maður stjórnar servo motor með microcontroller.
@@ -22,7 +22,7 @@ lcd.message = "Henrik\3 april"
 * til að stýra hraðanum á mótornum.
 * resistorinn er til þess að takmarka currentið, diode leyfir rafmagni bara að renna í eina átt til að verja arduinoið sjálft frá motornum, svo að rafmagnið rennur ekki til baka. 
 
-3.3
+# 3.3
 2.
 * stjórna mótorum.
 * L293D er með innbygðann diode.
